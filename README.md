@@ -2,7 +2,10 @@
 multithreaded programming in C++, experimental..
 
 They are based on references such as: C++ Concurrency in Action, Art of Multiprocessor Programming, Hands-On Concurrency with Rust.
-  
+
+# NOTE: DEPRECATED
+ - some of the code are unsound. See `parallel` (https://github.com/hypersimplex/parallel.git) instead
+
 # core implementations
   - combining tree
   - lock striped hashtable (chained, universal hashing)
@@ -144,5 +147,3 @@ They are based on references such as: C++ Concurrency in Action, Art of Multipro
     | stack_lockfree_elim_hp | 6/6 | 3.70e6 |
     | stack_lockfree_split_reference_hp | 6/6 | 1.55e6 |
     | stack with std::vector & mutex | 6/6 | 2.25e6 |
-
-  - latency: todo
